@@ -4,7 +4,8 @@ A Cisco Packet Tracer networking project that connects three local area networks
 
 ## Topology Diagram
 
-![Multi-Router Network Topology](topology.png)
+<img width="870" height="343" alt="image" src="https://github.com/user-attachments/assets/08bbe92d-93fc-476b-9cef-958e7429541c" />
+
 
 ---
 
